@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Meeting Finder",
+  "version": "1.63",
+  "description": "Jump to the any Meeting tab from any window",
+  "permissions": ["tabs", "storage", "contextMenus"],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    },
+    "default_title": "Meet Finder",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "jump-to-meet": {
+      "suggested_key": {
+        "default": "Alt+Shift+M",
+        "mac": "Alt+Shift+M"
+      },
+      "description": "Jump to Meet tab (bypasses popup)"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "Meeting-finder@local",
+      "strict_min_version": "109.0"
+    }
+  }
+}
